@@ -1,3 +1,9 @@
 *.sh
 .venv
 .env
+*.pyc
+__pycache__
+.vscode
+.idea
+.DS_Store
+.ipynb_checkpoints
