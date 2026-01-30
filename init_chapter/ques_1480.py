@@ -11,18 +11,18 @@ from timer import Timer
 
 class Solution:
     @Timer
-    def RunningSum(self, nums: List[int]) -> List[int]:
+    def runningSum(self, nums: List[int]) -> List[int]:
         return [sum(nums[: i + 1]) for i in range(len(nums))]
 
     @Timer
-    def RunningSumNumpy(self, nums: List[int]) -> List[int]:
+    def runningSumNumpy(self, nums: List[int]) -> List[int]:
         return np.cumsum(nums).tolist()
 
 
 if __name__ == "__main__":
     solution = Solution()
     nums = [1, 2, 3, 4]
-    print(solution.RunningSum(nums))
-    print(solution.RunningSumNumpy(nums))
+    print(solution.runningSum(nums))
+    print(solution.runningSumNumpy(nums))
 
 # %%
