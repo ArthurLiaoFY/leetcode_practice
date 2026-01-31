@@ -1,8 +1,6 @@
 # %%
-from typing import List
 import sys
 import os
-import numpy as np
 
 # Add the parent directory to sys.path to allow importing timer.py
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
