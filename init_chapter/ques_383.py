@@ -1,10 +1,10 @@
 from collections import Counter
 import sys
-import os
+from pathlib import Path
 
 # Add the parent directory to sys.path to allow importing timer.py
-sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from timer import Timer
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+from utils.timer import Timer
 
 
 class Solution:
