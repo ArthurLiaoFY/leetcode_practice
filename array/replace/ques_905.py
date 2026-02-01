@@ -1,5 +1,5 @@
 from pathlib import Path
-from typing import List, Tuple
+from typing import List
 import sys
 
 # Add the parent directory to sys.path to allow importing timer.py
