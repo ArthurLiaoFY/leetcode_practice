@@ -20,13 +20,14 @@ class Solution:
                 for j in range(n - 1, i, -1):
                     arr[j] = arr[j - 1]
                 if i + 1 < n:
-                    arr[i + 1] = 0  # 明確寫出 duplicate
+                    arr[i + 1] = 0
                 i += 2
             else:
                 i += 1
 
         return arr
 
+    @Timer
     def duplicateZerosOn(self, arr: List[int]) -> List[int]:
         pass
 
