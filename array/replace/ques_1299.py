@@ -11,12 +11,13 @@ from utils.timer import Timer
 class Solution:
     @Timer
     def replaceElements(self, arr: List[int]) -> List[int]:
+        # 如果向前之後又要向後,那為何不一開始就從後面開始向後呢
         max_right = -1
 
         for i in range(len(arr) - 1, -1, -1):
             current = arr[i]
-            arr[i] = max_right
             max_right = max(max_right, current)
+            arr[i] = max_right
             print(
                 f"current_idx: {i}, arr: {arr}, max_right: {max_right}, current: {current}"
             )

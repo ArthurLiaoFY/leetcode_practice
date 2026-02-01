@@ -11,12 +11,16 @@ from utils.timer import Timer
 class Solution:
     @Timer
     def moveZeroesGPT(self, nums: List[int]) -> None:
-        insert_pos = 0
+        insert_pos = 0  # 0 的位置
 
         for i in range(len(nums)):
-            if nums[i] != 0:
-                nums[insert_pos], nums[i] = nums[i], nums[insert_pos]
-                insert_pos += 1
+            if nums[i] != 0:  # i 是非0的位置
+                nums[insert_pos], nums[i] = (
+                    nums[i],
+                    nums[insert_pos],
+                )  # 把它放到insert_pos的位置
+                insert_pos += 1  # 3. insert_pos已經不是0的所以給它+1
+
             print(f"current nums: {nums}")
 
 

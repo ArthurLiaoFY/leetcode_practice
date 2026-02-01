@@ -20,12 +20,21 @@ class Solution:
                 # odd in front
                 if nums[end_idx] % 2 == 0:
                     # even in back
-                    tmp = nums[front_idx]
-                    nums[front_idx] = nums[end_idx]
-                    nums[end_idx] = tmp
+                    nums[front_idx], nums[end_idx] = nums[end_idx], nums[front_idx]
                     end_idx -= 1
                 else:
                     end_idx -= 1
+
+        return nums
+
+    @Timer
+    def sortArrayByParityForLoop(self, nums: List[int]) -> List[int]:
+        front_idx = 0  # even idx
+
+        for i in range(len(nums)):  # i is odd idx
+            if nums[i] % 2 == 0:
+                nums[front_idx], nums[i] = nums[i], nums[front_idx]
+                front_idx += 1
 
         return nums
 
@@ -33,3 +42,6 @@ class Solution:
 if __name__ == "__main__":
     solution = Solution()
     print(solution.sortArrayByParity(nums=[3, 1, 2, 4]))
+    print(solution.sortArrayByParityForLoop(nums=[3, 1, 2, 4]))
+    print(solution.sortArrayByParity(nums=[1, 1, 1, 2]))
+    print(solution.sortArrayByParityForLoop(nums=[1, 1, 1, 2]))
