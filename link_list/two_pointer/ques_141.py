@@ -1,20 +1,16 @@
 # %%
-from pathlib import Path
-from typing import List, Tuple, Optional
 import sys
+from pathlib import Path
+from typing import List, Optional, Tuple
 
 # Add the parent directory to sys.path to allow importing timer.py
 sys.path.append(str(Path(__file__).resolve().parents[2]))
+from link_list.list_node import ListNode
 from utils.timer import Timer
 
 
-class ListNode:
-    def __init__(self, x):
-        self.val = x
-        self.next = None
-
-
 class Solution:
+    @Timer
     def hasCycle(self, head: Optional[ListNode]) -> bool:
         seen = set()
         if head is None:
