@@ -5,12 +5,20 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "html2text>=2025.4.15",
     "numpy>=2.4.1",
-    "requests>=2.32.5",
 ]
 
 [dependency-groups]
 develop = [
     "ipykernel>=7.1.0",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+exclude = [
+    ".venv",
+    "build",
+    "dist",
+    "__pycache__",
 ]
